@@ -1,0 +1,10 @@
+project: savantenvs/fastfetch
+target: fastfetch-logo
+
+cmds:
+  - cmd: /mayhem/build-mayhem/fastfetch-mayhem -c none --pipe false --logo-type file --logo @@ -s title
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fastfetch-logo/testsuite

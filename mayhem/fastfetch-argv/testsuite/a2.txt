@@ -1,0 +1,14 @@
+--logo
+none
+--structure
+title:break
+--color-keys
+red
+--color-title
+38;5;100
+--bar-width
+20
+--percent-type
+3
+--size-binary-prefix
+si

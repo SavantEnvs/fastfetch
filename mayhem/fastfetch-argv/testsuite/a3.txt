@@ -1,0 +1,14 @@
+--logo-padding-left
+3
+--logo-color-1
+blue
+--stat
+2
+--show-errors
+true
+--structure
+title
+--duration-abbreviation
+true
+--temp-unit
+F

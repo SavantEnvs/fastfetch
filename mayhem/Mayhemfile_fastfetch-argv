@@ -1,0 +1,10 @@
+project: savantenvs/fastfetch
+target: fastfetch-argv
+
+cmds:
+  - cmd: /mayhem/build-mayhem/fastfetch-argv @@
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fastfetch-argv/testsuite

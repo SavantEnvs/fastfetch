@@ -1,0 +1,10 @@
+{
+  "logo": {"type": "none"},
+  "display": {"pipe": true},
+  "modules": [
+    {"type": "custom", "format": "golden-custom-module"},
+    {"type": "custom", "format": "{#1}x{#}"},
+    "break",
+    {"type": "custom", "format": "end"}
+  ]
+}

@@ -1,0 +1,5 @@
+HTTP/1.1 200 OK
+Content-Type: application/json
+Content-Length: 27
+
+{"ip":"1.2.3.4","loc":"x"}

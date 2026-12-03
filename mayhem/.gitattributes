@@ -1,0 +1,2 @@
+# Seeds are exact bytes (HTTP responses need their CRLFs); keep upstream's eol=lf off them.
+*/testsuite/** -text

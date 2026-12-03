@@ -1,0 +1,12 @@
+--logo-type
+data
+--logo
+$1AB\n$2CD
+--pipe
+true
+-s
+title:separator:break
+--separator
+ -> 
+--key-width
+10

@@ -1,0 +1,13 @@
+project: savantenvs/fastfetch
+target: fuzz-elf
+
+cmds:
+  - cmd: /mayhem/build-mayhem/fuzz_elf
+    libfuzzer: true
+    timeout: 10
+    # small.elf is 14424 bytes; Mayhem's default 8192-byte cap truncates it below the section table.
+    max_length: 65536
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz-elf/testsuite

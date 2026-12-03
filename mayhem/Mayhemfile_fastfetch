@@ -1,0 +1,12 @@
+project: savantenvs/fastfetch
+target: fastfetch
+
+cmds:
+  # config_main.c copies the input into a private mkdtemp dir as config.jsonc (fastfetch appends
+  # ".jsonc" to any other path) and runs `fastfetch -c` on it.
+  - cmd: /mayhem/build-mayhem/fastfetch-config @@
+    timeout: 10
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fastfetch/testsuite

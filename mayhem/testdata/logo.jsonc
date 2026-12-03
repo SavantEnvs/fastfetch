@@ -1,0 +1,8 @@
+{
+  "logo": {"type": "data", "source": "AB\nCDEF\nG", "padding": {"left": 1, "right": 2}},
+  "display": {"pipe": true},
+  "modules": [
+    {"type": "custom", "format": "one"},
+    {"type": "custom", "format": "two"}
+  ]
+}
